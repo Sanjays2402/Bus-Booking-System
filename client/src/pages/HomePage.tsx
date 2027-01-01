@@ -138,7 +138,7 @@ export default function HomePage() {
 
       {/* Footer */}
       <footer className="glass-strong mt-16 py-8 text-center text-sm text-white/30">
-        <p>© 2026 BusGo. Built with ❤️ by Sanjay Santhanam</p>
+        <p>© 2027 BusGo. Built with ❤️ by Sanjay Santhanam</p>
       </footer>
     </div>
   );
