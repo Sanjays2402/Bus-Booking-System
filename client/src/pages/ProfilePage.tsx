@@ -16,7 +16,10 @@ export default function ProfilePage() {
   const [cancelTarget, setCancelTarget] = useState<string | null>(null);
 
   useEffect(() => {
-    if (!user) return navigate('/auth');
+    if (!user) {
+      navigate('/auth');
+      return;
+    }
     api.getMyBookings().then(setBookings).catch(() => {}).finally(() => setLoading(false));
   }, [user, navigate]);
 
